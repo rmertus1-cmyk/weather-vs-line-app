@@ -1,0 +1,10 @@
+# Databricks App config. DATABRICKS_APP_PORT is filled in by Databricks at runtime.
+command: ['uvicorn', 'app:app', '--host', '0.0.0.0', '--port', '$DATABRICKS_APP_PORT']
+
+env:
+  # The SQL warehouse is attached as an app resource with the key "sql-warehouse".
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  # Set to "true" to serve the saved sample numbers instead of querying the warehouse.
+  - name: MOCK
+    value: 'false'
