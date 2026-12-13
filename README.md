@@ -1,6 +1,6 @@
 # Weather vs. the Line: a Databricks App
 
-A React app on top of my [NFL weather pipeline](https://github.com/YOUR-USERNAME/nfl-weather-vegas). It reads the same gold metric view as the Databricks dashboard, so every number matches, and adds what a dashboard can't: a wind slider and a game-by-game lookup with the hourly weather during the game.
+A React app on top of my [[NFL weather pipeline](https://github.com/rmertus1-cmyk/weather-vs-line-app). It reads the same gold metric view as the Databricks dashboard, so every number matches, and adds what a dashboard can't: a wind slider and a game-by-game lookup with the hourly weather during the game.
 
 ![App](images/app.png)
 
